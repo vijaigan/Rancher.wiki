@@ -1,11 +1,11 @@
-Welcome to the Rancher wiki!
+# Welcome to the Rancher installation on Debian Stretch!
 
-Installation notes for Installing running Rancher on Debian Stretch.
+## Installation notes for Installing running Rancher on Debian Stretch.
 
 Reference Links 
 
-http://rancher.com/docs/rancher/v2.0/en/quick-start-guide/
-https://docs.docker.com/engine/installation/linux/docker-ce/
+1. Rancher Quick Start [Guide](http://rancher.com/docs/rancher/v2.0/en/quick-start-guide/)
+2. Docker Installation [Guide](https://docs.docker.com/engine/installation/linux/docker-ce/)
 
 ### Debian Release information  
 ```
@@ -150,7 +150,7 @@ a7c531d29593        rancher/net:v0.12.3         "/rancher-entrypoi..."   44 seco
 126c894f4bb4        rancher/server:preview      "/usr/bin/entry /u..."   28 minutes ago      Up 27 minutes       3306/tcp, 0.0.0.0:8080->8080/tcp   epic_almeida
 gvijai@raghar:~$ 
 ```
-#End of Document 
+## End of Document 
 
 
 
