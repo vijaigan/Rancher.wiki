@@ -1,6 +1,7 @@
-# Welcome to the Rancher installation on Debian Stretch!
+# Welcome to the Rancher installation on Debian Stretch! using docker
 
 ## Installation notes for Installing running Rancher on Debian Stretch.
+The document provides step-by-step procedure for installing and running rancher via docker image for testing purpose.
 
 Reference Links 
 
@@ -15,14 +16,15 @@ Distributor ID:	Debian
 Description:	Debian GNU/Linux 9.1 (stretch)
 Release:	9.1
 Codename:	stretch
-
-gvijai@raghar:~$ sudo apt-get update
-``` 
+```
+ 
 
 ## Install Docker 
 ### Dependent packages installation for Debian 
 
 ```
+gvijai@raghar:~$ sudo apt-get update
+
 gvijai@raghar:~$ sudo apt-get install apt-transport-https ca-certificates curl gnupg2 software-properties-common
 
 gvijai@raghar:~$ curl -fsSL https://download.docker.com/linux/$(. /etc/os-release; echo "$ID")/gpg | sudo apt-key add - 
